@@ -37,6 +37,7 @@ Use this checklist to revisit problems without consulting the solution. The goal
 | Problem | Technique | Self-check |
 | --- | --- | --- |
 | [Design Linked List — 707](https://leetcode.com/problems/design-linked-list/) | Traversal and pointer rewiring | Why stop at index - 1, preserve the next link, and update size exactly once? |
+| [Palindrome Linked List — 234](https://leetcode.com/problems/palindrome-linked-list/) | Array + two pointers | Why does copying node values allow comparison from both ends, and what is the auxiliary space cost? |
 
 See [Linked List Interview Patterns](linked-list/linked-list-patterns.md) for related exercises.
 
