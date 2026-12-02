@@ -23,6 +23,7 @@ Each problem note focuses on the approach, complexity, edge cases, and the reaso
 | Linked lists | [Design Linked List](linked-list/design-linked-list.md) · [JavaScript](linked-list/design-linked-list.js) | [LeetCode 707](https://leetcode.com/problems/design-linked-list/) |
 | Linked lists | [Linked List Cycle](linked-list/linked-list-cycle.md) · [JavaScript](linked-list/linked-list-cycle.js) | [LeetCode 141](https://leetcode.com/problems/linked-list-cycle/) |
 | Linked lists | [Palindrome Linked List](linked-list/palindrome-linked-list.md) · [JavaScript](linked-list/palindrome-linked-list.js) | [LeetCode 234](https://leetcode.com/problems/palindrome-linked-list/) |
+| Linked lists | [Intersection of Two Linked Lists](linked-list/intersection-of-two-linked-lists.md) · [JavaScript](linked-list/intersection-of-two-linked-lists.js) | [LeetCode 160](https://leetcode.com/problems/intersection-of-two-linked-lists/) |
 | Read/write two pointers | [Remove Duplicates from Sorted Array](arrays/two-pointers.md#readwrite-pointers-remove-duplicates) · [JavaScript](arrays/remove-duplicates-sorted-array.js) | [LeetCode 26](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) |
 | Read/write two pointers | [Move Zeroes](arrays/move-zeroes.md) · [JavaScript](arrays/move-zeroes.js) | [LeetCode 283](https://leetcode.com/problems/move-zeroes/) |
 | Backward two pointers | [Merge Sorted Array](arrays/two-pointers.md#backward-pointers-merge-sorted-array) | [LeetCode 88](https://leetcode.com/problems/merge-sorted-array/) |
